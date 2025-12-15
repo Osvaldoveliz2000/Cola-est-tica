@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\Cola estática\bin\Debug\net8.0\Cola estática.exe
+C:\Users\Usuario\source\repos\Cola estática\bin\Debug\net8.0\Cola estática.deps.json
+C:\Users\Usuario\source\repos\Cola estática\bin\Debug\net8.0\Cola estática.runtimeconfig.json
+C:\Users\Usuario\source\repos\Cola estática\bin\Debug\net8.0\Cola estática.dll
+C:\Users\Usuario\source\repos\Cola estática\bin\Debug\net8.0\Cola estática.pdb
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.dll
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\refint\Cola estática.dll
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.pdb
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\Cola estática.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Cola estática\obj\Debug\net8.0\ref\Cola estática.dll
